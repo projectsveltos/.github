@@ -61,7 +61,7 @@ Sveltos stands out for:
 
 ### Explore the Sveltos dashboard
 
-[![Sveltos Dashboard](https://img.youtube.com/vi/FjFtvrG8LWQ/0.jpg)](https://www.youtube.com/watch?v=FjFtvrG8LWQ)
+[![Sveltos Dashboard](https://img.youtube.com/vi/L3bSYYvclJU/0.jpg)](https://www.youtube.com/watch?v=L3bSYYvclJU)
 
 ## Contact and community
 
